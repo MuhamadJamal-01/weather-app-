@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Haaac</string>
+    <string name="checkmark_content_description">Completed</string>
+    <string name="task_item_content_description">Task item</string>
+</resources>
